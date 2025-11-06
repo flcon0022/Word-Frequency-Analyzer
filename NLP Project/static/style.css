@@ -1,0 +1,27 @@
+/* Gradient navbar */
+.bg-gradient {
+  background: linear-gradient(90deg, #4e54c8, #8f94fb);
+}
+
+/* Gradient button */
+.btn-gradient {
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+  border: none;
+  color: white;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.btn-gradient:hover {
+  opacity: 0.85;
+}
+
+/* Word Cloud */
+#wordcloud {
+  max-width: 100%;
+  max-height: 450px;
+  object-fit: contain;
+  border: 2px solid #eee;
+  border-radius: 8px;
+  padding: 5px;
+  background: #fff;
+}
